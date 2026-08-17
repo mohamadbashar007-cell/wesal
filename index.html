@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#400d00" />
+    <meta name="description" content="وصال — رحلات فاخرة تتجاوز المسافة. نقل سياحي، رحلات خاصة، وتجارب مصممة بعناية." />
+    <link rel="icon" type="image/png" href="/assets/wesal-logo-maroon.png" />
+    <title>وصال | أبعد من المسافة</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#mainContent" data-i18n="skip.content">تخطَّ إلى المحتوى</a>
+    <div class="page-progress" aria-hidden="true"><span></span></div>
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#top" aria-label="Wesal home">
+        <img src="/assets/wesal-logo-sand.png" alt="وصال — أبعد من المسافة" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <a href="#story" data-i18n="nav.story">عن وصال</a>
+        <a href="#services" data-i18n="nav.services">خدماتنا</a>
+        <a href="#fleet" data-i18n="nav.fleet">الأسطول</a>
+        <a href="#destinations" data-i18n="nav.destinations">الوجهات</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+        <a class="nav-book" href="#booking">
+          <span data-i18n="nav.book">احجز رحلتك</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="mobile-menu-inner">
+        <p class="menu-index">WESAL / 2026</p>
+        <nav aria-label="قائمة الجوال">
+          <a href="#story"><span>01</span><b data-i18n="nav.story">عن وصال</b></a>
+          <a href="#services"><span>02</span><b data-i18n="nav.services">خدماتنا</b></a>
+          <a href="#fleet"><span>03</span><b data-i18n="nav.fleet">الأسطول</b></a>
+          <a href="#destinations"><span>04</span><b data-i18n="nav.destinations">الوجهات</b></a>
+        </nav>
+        <a class="mobile-book" href="#booking" data-i18n="nav.book">احجز رحلتك</a>
+      </div>
+    </div>
+
+    <main id="mainContent">
+      <span id="top" aria-hidden="true"></span>
+      <section class="hero" aria-labelledby="heroTitle">
+        <img class="hero-image" src="/assets/wesal-hero.png" alt="حافلة وصال فاخرة تعبر طريقًا جبليًا وقت الغروب" />
+        <div class="hero-shade"></div>
+        <div class="hero-orbit" aria-hidden="true"><span></span></div>
+
+        <div class="hero-content">
+          <div class="hero-copy" data-reveal>
+            <p class="eyebrow"><i></i><span data-i18n="hero.eyebrow">نصل بك إلى ما هو أبعد</span></p>
+            <h1 id="heroTitle" data-i18n="hero.title">ما بينك وبين وجهتك، <em>تجربة.</em></h1>
+            <p class="hero-intro" data-i18n="hero.body">رحلات راقية صُممت لتمنحك راحة الطريق، وأناقة الوصول، وطمأنينة كل لحظة بينهما.</p>
+            <div class="hero-ctas">
+              <a class="button button-primary" href="#booking"><span data-i18n="hero.cta">ابدأ رحلتك</span><b aria-hidden="true">↗</b></a>
+              <a class="text-link" href="#story"><span data-i18n="hero.discover">اكتشف وصال</span><i aria-hidden="true"></i></a>
+            </div>
+          </div>
+
+          <div class="hero-side-note" data-reveal>
+            <span>24.7136° N</span>
+            <span>46.6753° E</span>
+            <b data-i18n="hero.location">الرياض، المملكة العربية السعودية</b>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#story" aria-label="مرر للأسفل">
+          <span data-i18n="hero.scroll">اكتشف</span><i></i>
+        </a>
+      </section>
+
+      <section class="quick-booking" id="booking" aria-label="الحجز السريع">
+        <div class="booking-heading">
+          <span>01</span>
+          <div><small data-i18n="booking.kicker">حجز سريع</small><strong data-i18n="booking.title">إلى أين نأخذك؟</strong></div>
+        </div>
+        <form id="bookingForm">
+          <label class="booking-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.3 7-12A7 7 0 1 0 5 9c0 6.7 7 12 7 12Z"/><circle cx="12" cy="9" r="2.2"/></svg>
+            <span><small data-i18n="booking.from">نقطة الانطلاق</small><select id="from" required aria-label="نقطة الانطلاق"><option value="Riyadh">الرياض</option><option value="Jeddah">جدة</option><option value="AlUla">العلا</option><option value="Dammam">الدمام</option></select></span>
+          </label>
+          <label class="booking-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.3 7-12A7 7 0 1 0 5 9c0 6.7 7 12 7 12Z"/><circle cx="12" cy="9" r="2.2"/></svg>
+            <span><small data-i18n="booking.to">الوجهة</small><select id="to" required aria-label="الوجهة"><option value="Jeddah">جدة</option><option value="AlUla">العلا</option><option value="Dammam">الدمام</option><option value="Riyadh">الرياض</option></select></span>
+          </label>
+          <label class="booking-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4m8-4v4M3 10h18"/></svg>
+            <span><small data-i18n="booking.date">تاريخ الرحلة</small><input id="tripDate" type="date" required /></span>
+          </label>
+          <label class="booking-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 2.5-6 6-6s6 2 6 6M16 4.5a3 3 0 0 1 0 5.8M18 14c2 .7 3 2.4 3 5"/></svg>
+            <span><small data-i18n="booking.guests">المسافرون</small><select id="guests" aria-label="عدد المسافرين"><option value="1">1 مسافر</option><option value="2">2 مسافران</option><option value="3">3 مسافرين</option><option value="4">4 مسافرين</option><option value="5+">+5 مسافرين</option></select></span>
+          </label>
+          <button class="booking-submit" type="submit" aria-label="ابحث عن رحلة"><span data-i18n="booking.search">ابحث</span><b>↗</b></button>
+        </form>
+      </section>
+
+      <section class="story section" id="story">
+        <div class="section-index" data-reveal><span>01</span><i></i><small>OUR STORY</small></div>
+        <div class="story-layout">
+          <div class="story-title" data-reveal>
+            <p class="section-kicker" data-i18n="story.kicker">أبعد من المسافة</p>
+            <h2 data-i18n="story.title">كل طريق يحمل حكاية، ونحن نجعلها <em>تستحق أن تُروى.</em></h2>
+          </div>
+          <div class="story-body" data-reveal>
+            <p data-i18n="story.body">وصال شركة حديثة للنقل والسياحة، وُلدت لتصل الناس أينما كانوا. نجمع بين الراحة والأمان والأناقة لنصنع من كل رحلة تجربة سلسة، سواء كانت انتقالًا خاصًا أو مغامرة عفوية.</p>
+            <a class="text-link dark" href="#services"><span data-i18n="story.link">اعرف المزيد عنا</span><i></i></a>
+          </div>
+        </div>
+        <div class="metrics" data-reveal>
+          <article><strong>24/7</strong><span data-i18n="metrics.support">خدمة على مدار الساعة</span></article>
+          <article><strong>12+</strong><span data-i18n="metrics.destinations">وجهة مختارة</span></article>
+          <article><strong>98%</strong><span data-i18n="metrics.satisfaction">رضا المسافرين</span></article>
+          <article><strong>1<sup>st</sup></strong><span data-i18n="metrics.class">راحة من الدرجة الأولى</span></article>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="section-index light" data-reveal><span>02</span><i></i><small>THE WESAL WAY</small></div>
+        <div class="services-heading" data-reveal>
+          <div><p class="section-kicker" data-i18n="services.kicker">تجربة وصال</p><h2 data-i18n="services.title">خدمة تُشعرك<br />أن الطريق <em>لك وحدك.</em></h2></div>
+          <p data-i18n="services.body">من أول ترحيب وحتى الوصول، كل تفصيل مدروس ليمنحك تجربة هادئة، شخصية، واستثنائية.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card" data-reveal>
+            <span class="card-no">01</span>
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M9 44h46M14 44V24l18-10 18 10v20M24 44V31h16v13M28 22h8"/></svg></div>
+            <h3 data-i18n="services.private.title">رحلات خاصة</h3>
+            <p data-i18n="services.private.body">سيارة أو حافلة خاصة، وجدول يُصمم بالكامل حولك.</p>
+            <a href="#booking" aria-label="رحلات خاصة">↗</a>
+          </article>
+          <article class="service-card featured" data-reveal>
+            <span class="card-no">02</span>
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M12 45h40l-3-24H15l-3 24Zm0-8h40M21 45v5m22-5v5M22 28h20"/><circle cx="21" cy="37" r="2"/><circle cx="43" cy="37" r="2"/></svg></div>
+            <h3 data-i18n="services.routes.title">خطوط بين المدن</h3>
+            <p data-i18n="services.routes.body">مواعيد موثوقة، مقاعد رحبة، ووصول بلا تنازلات.</p>
+            <a href="#booking" aria-label="خطوط بين المدن">↗</a>
+          </article>
+          <article class="service-card" data-reveal>
+            <span class="card-no">03</span>
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M11 48h42M16 48l4-25h24l4 25M25 23l2-8h10l2 8M25 33h14M22 41h20"/></svg></div>
+            <h3 data-i18n="services.corporate.title">نقل الشركات</h3>
+            <p data-i18n="services.corporate.body">حلول مرنة للفرق والفعاليات والضيوف المهمين.</p>
+            <a href="#booking" aria-label="نقل الشركات">↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="fleet" id="fleet">
+        <div class="fleet-image-wrap" data-reveal>
+          <img src="/assets/wesal-interior.png" alt="المقصورة الداخلية الفاخرة لحافلات وصال" loading="lazy" />
+          <span class="image-label"><b>W</b><small data-i18n="fleet.label">تفاصيل صُممت لراحتك</small></span>
+        </div>
+        <div class="fleet-copy" data-reveal>
+          <div class="section-index"><span>03</span><i></i><small>OUR FLEET</small></div>
+          <p class="section-kicker" data-i18n="fleet.kicker">رفاهية تتحرك معك</p>
+          <h2 data-i18n="fleet.title">مساحتك الخاصة،<br /><em>على امتداد الطريق.</em></h2>
+          <p data-i18n="fleet.body">أسطول حديث بمقاعد رحبة، أجواء هادئة، واتصال دائم. لأن الراحة ليست إضافة في وصال؛ بل هي نقطة البداية.</p>
+          <ul>
+            <li><span></span><b data-i18n="fleet.item1">مقاعد جلدية واسعة قابلة للإمالة</b></li>
+            <li><span></span><b data-i18n="fleet.item2">إنترنت سريع وشحن شخصي</b></li>
+            <li><span></span><b data-i18n="fleet.item3">تعقيم ومراقبة سلامة قبل كل رحلة</b></li>
+          </ul>
+          <a class="button button-outline" href="#booking"><span data-i18n="fleet.cta">اختر رحلتك</span><b>↗</b></a>
+        </div>
+      </section>
+
+      <section class="destinations section" id="destinations">
+        <div class="section-index" data-reveal><span>04</span><i></i><small>CURATED DESTINATIONS</small></div>
+        <div class="destinations-heading" data-reveal>
+          <div><p class="section-kicker" data-i18n="dest.kicker">وجهات مختارة</p><h2 data-i18n="dest.title">أماكن نصل إليها،<br /><em>وذكريات تبقى.</em></h2></div>
+          <div class="carousel-controls"><button id="prevDestination" aria-label="السابق">←</button><button id="nextDestination" aria-label="التالي">→</button></div>
+        </div>
+        <div class="destination-track" id="destinationTrack">
+          <article class="destination-card destination-riyadh" data-reveal>
+            <span>01 / CAPITAL</span><div><small data-i18n="dest.riyadh.sub">نبض المملكة المتجدد</small><h3 data-i18n="dest.riyadh.title">الرياض</h3><a href="#booking">↗</a></div>
+          </article>
+          <article class="destination-card destination-alula" data-reveal>
+            <span>02 / HERITAGE</span><div><small data-i18n="dest.alula.sub">تاريخ يرويه الحجر</small><h3 data-i18n="dest.alula.title">العلا</h3><a href="#booking">↗</a></div>
+          </article>
+          <article class="destination-card destination-jeddah" data-reveal>
+            <span>03 / COAST</span><div><small data-i18n="dest.jeddah.sub">حيث يلتقي البحر بالحياة</small><h3 data-i18n="dest.jeddah.title">جدة</h3><a href="#booking">↗</a></div>
+          </article>
+          <article class="destination-card destination-dammam" data-reveal>
+            <span>04 / EASTERN</span><div><small data-i18n="dest.dammam.sub">أفق الخليج الهادئ</small><h3 data-i18n="dest.dammam.title">الدمام</h3><a href="#booking">↗</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <div class="final-pattern" aria-hidden="true"></div>
+        <div class="final-content" data-reveal>
+          <img src="/assets/wesal-logo-sand.png" alt="وصال" />
+          <p class="section-kicker" data-i18n="final.kicker">جاهز للانطلاق؟</p>
+          <h2 data-i18n="final.title">وجهتك أقرب<br />مما <em>تتخيل.</em></h2>
+          <a class="button button-sand" href="#booking"><span data-i18n="final.cta">احجز رحلتك الآن</span><b>↗</b></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-top">
+        <img src="/assets/wesal-logo-maroon.png" alt="وصال" />
+        <p data-i18n="footer.tagline">أبعد من المسافة،<br />أقرب إلى ما يهم.</p>
+        <div class="footer-links"><a href="#story" data-i18n="nav.story">عن وصال</a><a href="#services" data-i18n="nav.services">خدماتنا</a><a href="#fleet" data-i18n="nav.fleet">الأسطول</a><a href="#booking" data-i18n="nav.book">احجز رحلتك</a></div>
+        <div class="footer-contact"><a href="mailto:journey@wesal.co">journey@wesal.co</a><span>Riyadh, Saudi Arabia</span></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 WESAL. ALL RIGHTS RESERVED.</span><span>BEYOND DISTANCE</span><a href="#top" data-i18n="footer.top">العودة للأعلى ↑</a></div>
+    </footer>
+
+    <div class="booking-toast" id="bookingToast" role="status" aria-live="polite">
+      <span>✓</span><div><strong data-i18n="toast.title">طلبك جاهز</strong><p id="toastMessage"></p></div><button type="button" aria-label="إغلاق">×</button>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
